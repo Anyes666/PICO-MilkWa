@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=1024, user-scalable=no, viewport-fit=cover"><meta name="theme-color" content="#233e37"><link rel="icon" type="image/png" href="app-icon.png"><title>奶家物语：回响谷</title><link rel="stylesheet" href="valley.css?v=2774d0c0abdf"></head>
+<body>
+<div id="stage">
+<canvas width="1024" height="576" id="world" tabindex="0" aria-label="奶家物语：回响谷，左摇杆移动，右摇杆转向"></canvas>
+<div id="loading" role="status"><div class="load-mark" data-icon="bell"></div><h1>奶家物语：回响谷</h1><p id="loadmsg">正在进入山谷…</p><progress></progress></div>
+<div id="hud" hidden>
+<header class="location"><span class="sigil" data-icon="valley"></span><div><small>奶家物语：回响谷</small><h1 id="area">溪边营地</h1></div></header>
+<button id="quest" class="quest hudbtn"><span class="quest-gem" data-icon="gem"></span><span><strong id="goalTitle">唤醒山顶石钟</strong><small id="goalHint"></small><small id="taskAction"></small></span><i id="gems"></i></button>
+<div class="nav"><button id="mapBtn" class="minimap" aria-label="打开山谷地图"><canvas id="mini" width="214" height="214"></canvas><b>N</b></button><div class="nav-buttons"><button id="callCart" hidden data-act="cart" title="栗壳车（左握把＋X）" aria-label="召唤栗壳车"><i data-icon="cart"></i><kbd>握＋X</kbd></button><button id="audioBtn" aria-label="开启环境声" title="环境声"></button><button id="settingsBtn" data-icon="settings" aria-label="设置与操作" title="设置与操作"></button></div></div>
+<div id="boss" hidden><strong>石鼓守卫</strong><small id="bossHint"></small><i><b></b></i></div>
+<aside id="speech" aria-live="polite" hidden><b></b><span></span></aside><div id="impact" aria-hidden="true"></div>
+<div id="toast" aria-live="polite"></div><div id="caption"></div>
+<aside id="keepsake" aria-live="polite" hidden><i data-icon="bell"></i><div><strong></strong><small></small></div></aside>
+<div id="vitals"><button type="button" id="partyBtn" class="portrait" aria-label="打开队伍配置" title="队伍配置（左握把＋按右摇杆）"><img id="playerPortrait" alt=""><span>队伍</span></button><div class="meter-panel"><div class="player-name"><span id="playerName">奶蛙</span> <small id="rank">回响 0</small></div><div class="meter hp"><b></b></div><div class="meter stamina"><b></b></div></div><button id="snack" data-act="eat" aria-label="食用蜜果"><span data-icon="fruit"></span><b id="fruitCount">1</b><kbd>握＋B</kbd></button></div>
+<div id="quickParty" role="group" aria-label="队伍快捷切换"></div>
+<div id="partyStatus" hidden></div>
+<div id="touchDeck" class="touch-area">
+  <div id="context" data-control-id="use" hidden><button data-act="use"><kbd>Y</kbd><span></span></button></div>
+  <div id="movePad" data-control-id="move" aria-label="移动摇杆"><div></div></div>
+  <div id="actions"><button data-act="bowl" data-control-id="bowl" class="ability bowl" title="敲碗寻声 · 金圈时招架（X）" aria-label="敲碗寻声"><i data-icon="bowl"></i><em id="echoMeter"></em><kbd>X</kbd></button><button data-act="dodge" data-control-id="dodge" class="ability small" aria-label="闪避"><i data-icon="dodge"></i><kbd>B</kbd></button><button data-act="jump" data-control-id="jump" class="ability small" aria-label="跳跃、攀爬或滑翔"><i data-icon="jump"></i><kbd>A</kbd></button><button data-act="wave" data-control-id="wave" class="ability wave" aria-label="水滴冲击"><i data-icon="wave"></i><em id="cool"></em><kbd>按右杆</kbd></button><button data-act="burst" data-control-id="burst" class="ability burst" aria-label="雷霆狂笑"><i data-icon="bell"></i><em id="burstMeter"></em><kbd>握＋A</kbd></button><button data-act="attack" data-control-id="attack" class="ability attack" aria-label="普通攻击"><i data-icon="punch"></i><kbd>右握把</kbd></button></div>
+  <button id="sprint" data-control-id="sprint" aria-label="切换疾跑" data-icon="run"></button>
+</div>
+<button id="skipMeal" data-act="use" hidden>跳过聚餐　Y</button>
+<div id="keyhelp">左杆移动 <span>·</span> 右杆转向 <span>·</span> 扳机点选 <span>·</span> 握＋ 为左握把</div>
+</div>
+<aside id="sailCue" hidden>
+  <header><b id="sailTitle"></b><span id="sailTally"></span><time id="sailTime"></time><button id="exitSail">返岸</button></header>
+  <i><b></b></i><strong id="sailAction"></strong>
+</aside>
+<aside id="echoCue" hidden><strong id="echoLabel"></strong><span id="echoAction"></span><i><b></b></i><button id="exitEcho">离开</button></aside>
+<strong id="airSong" aria-live="polite"></strong>
+<aside id="mailFloat" hidden><span>载着信，去找那个大个子</span><button id="blowWind">吹一阵风</button><button id="endLetter">跳过</button></aside>
+<section id="mailYard" aria-label="水帘邮局" hidden>
+  <header><span id="mailStage"></span><strong id="mailName"></strong><small id="mailMeter"></small></header>
+  <p id="mailHint" aria-live="polite"></p>
+  <div class="directions" role="group" aria-label="走一格">
+    <button data-step="0" aria-label="向上"></button><button data-step="1" aria-label="向右"></button>
+    <button data-step="2" aria-label="向下"></button><button data-step="3" aria-label="向左"></button><small id="mailWalk"></small>
+  </div>
+  <nav aria-label="推信包操作"><button id="mailUndo" data-mail="bowl"></button><button id="mailHelp" data-mail="wave"></button><button id="mailReset" data-mail="jump"></button></nav>
+  <article><strong id="mailResult"></strong><p id="mailStory"></p>
+    <button data-letter="0"></button><button data-letter="1"></button>
+    <footer><button id="mailAgain" data-mail="jump">再试一次</button><button id="mailAdvance" data-mail="use"></button></footer>
+  </article>
+  <button id="mailExit" data-mail="dodge"></button>
+</section>
+<section id="cook" aria-label="野炊灶" hidden>
+ <header><button id="cookLeft" aria-label="上一道菜">‹</button><b id="cookTitle"></b><button id="cookRight" aria-label="下一道菜">›</button></header>
+ <small id="cookAction"></small><div id="cookHeat"><i id="cookBand"></i><b></b></div><p id="cookTip"></p>
+ <footer><button id="cookFire">添柴</button><button id="cookDo">开火</button><button id="cookCancel">离开</button></footer>
+</section>
+<section id="panel" hidden aria-label="游戏面板"><div class="sheet"><header><div><small>奶家物语：回响谷</small><h2 id="panelTitle"></h2></div><button id="closePanel" aria-label="关闭面板" data-icon="close"></button></header><div id="panelBody"></div></div>
+  <section id="touchEditor" role="dialog" aria-modal="true" aria-labelledby="layoutHeading" hidden>
+    <header class="layout-toolbar">
+      <div><h2 id="layoutHeading">调整屏幕按钮</h2><p id="layoutHint" role="status">按住扳机拖动屏幕按钮</p></div>
+      <div class="layout-tools"><button type="button" id="layoutDefault">恢复默认</button><button type="button" id="layoutCancel">取消</button><button type="button" id="layoutSave">保存</button></div>
+    </header>
+    <div id="layoutField" class="touch-area" role="group" aria-label="可拖动的屏幕按钮"></div>
+  </section>
+</section>
+<div id="rotate"><span data-icon="rotate"></span><b>请横屏探索回响谷</b><small>将手机转至横向以使用摇杆和技能。</small></div>
+</div><script type="module" src="runtime/valley.js?v=645fc0a6487b"></script></body></html>

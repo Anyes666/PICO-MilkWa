@@ -1,0 +1,7 @@
+# Preserve the byte streams used by the cloud build and the asset inventory.
+* -text
+/README.md text eol=lf
+/THIRD_PARTY.md text eol=lf
+unityLibrary/src/main/assets/** -text
+.gitignore text eol=lf
+.gitattributes text eol=lf

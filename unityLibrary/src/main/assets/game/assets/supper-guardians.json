@@ -1,0 +1,192 @@
+{
+  "Boss": {
+    "Boss": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "BossCore": {
+      "parent": "Boss",
+      "pivot": [
+        0.0,
+        0.978,
+        1.751
+      ]
+    },
+    "BossHead": {
+      "parent": "Boss",
+      "pivot": [
+        0.0,
+        0.0,
+        2.524
+      ]
+    },
+    "BossEyes": {
+      "parent": "BossHead",
+      "pivot": [
+        0.0,
+        0.577,
+        0.496
+      ]
+    },
+    "BossFrown": {
+      "parent": "BossHead",
+      "pivot": [
+        0.0,
+        0.59,
+        0.426
+      ]
+    },
+    "BossSmile": {
+      "parent": "BossHead",
+      "pivot": [
+        0.0,
+        0.59,
+        0.426
+      ]
+    },
+    "BossArmR": {
+      "parent": "Boss",
+      "pivot": [
+        1.2,
+        0.0,
+        2.35
+      ]
+    },
+    "BossFootR": {
+      "parent": "Boss",
+      "pivot": [
+        0.565,
+        0.0,
+        0.69
+      ]
+    },
+    "BossArmL": {
+      "parent": "Boss",
+      "pivot": [
+        -1.2,
+        0.0,
+        2.35
+      ]
+    },
+    "BossFootL": {
+      "parent": "Boss",
+      "pivot": [
+        -0.565,
+        0.0,
+        0.69
+      ]
+    }
+  },
+  "Beast": {
+    "Beast": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "BeastHead": {
+      "parent": "Beast",
+      "pivot": [
+        0.0,
+        0.535,
+        0.661
+      ]
+    },
+    "BeastEyes": {
+      "parent": "BeastHead",
+      "pivot": [
+        0.0,
+        0.727,
+        0.117
+      ]
+    },
+    "BeastFootR": {
+      "parent": "Beast",
+      "pivot": [
+        0.416,
+        -0.562,
+        0.482
+      ]
+    },
+    "BeastArmR": {
+      "parent": "Beast",
+      "pivot": [
+        0.416,
+        0.486,
+        0.482
+      ]
+    },
+    "BeastFootL": {
+      "parent": "Beast",
+      "pivot": [
+        -0.416,
+        -0.562,
+        0.482
+      ]
+    },
+    "BeastArmL": {
+      "parent": "Beast",
+      "pivot": [
+        -0.416,
+        0.486,
+        0.482
+      ]
+    },
+    "BeastTail": {
+      "parent": "Beast",
+      "pivot": [
+        0.0,
+        -0.792,
+        0.655
+      ]
+    }
+  },
+  "Wisp": {
+    "Wisp": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "WispEyes": {
+      "parent": "Wisp",
+      "pivot": [
+        0.0,
+        0.402,
+        1.146
+      ]
+    },
+    "WispWingR": {
+      "parent": "Wisp",
+      "pivot": [
+        0.231,
+        0.0,
+        1.218
+      ]
+    },
+    "WispWingL": {
+      "parent": "Wisp",
+      "pivot": [
+        -0.231,
+        0.0,
+        1.218
+      ]
+    },
+    "WispTail": {
+      "parent": "Wisp",
+      "pivot": [
+        0.0,
+        0.0,
+        0.776
+      ]
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "Tangtang": {
+    "Tangtang": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "TangtangTail": {
+      "parent": "Tangtang",
+      "pivot": [
+        0.0,
+        0.131,
+        0.132
+      ]
+    },
+    "TangtangHead": {
+      "parent": "Tangtang",
+      "pivot": [
+        0.0,
+        0.0,
+        0.355
+      ]
+    },
+    "TangtangEyes": {
+      "parent": "TangtangHead",
+      "pivot": [
+        0.0,
+        -0.246,
+        0.191
+      ]
+    },
+    "TangtangSad": {
+      "parent": "TangtangHead",
+      "pivot": [
+        0.0,
+        -0.256,
+        0.147
+      ]
+    },
+    "TangtangHappy": {
+      "parent": "TangtangHead",
+      "pivot": [
+        0.0,
+        -0.256,
+        0.147
+      ]
+    },
+    "TangtangArmL": {
+      "parent": "Tangtang",
+      "pivot": [
+        0.169,
+        -0.036,
+        0.274
+      ]
+    },
+    "TangtangFootL": {
+      "parent": "Tangtang",
+      "pivot": [
+        0.094,
+        0.0,
+        0.114
+      ]
+    },
+    "TangtangArmR": {
+      "parent": "Tangtang",
+      "pivot": [
+        -0.169,
+        -0.036,
+        0.274
+      ]
+    },
+    "TangtangFootR": {
+      "parent": "Tangtang",
+      "pivot": [
+        -0.094,
+        0.0,
+        0.114
+      ]
+    }
+  },
+  "Bounce": {
+    "Bounce": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "BounceCap": {
+      "parent": "Bounce",
+      "pivot": [
+        0.0,
+        0.0,
+        0.781
+      ]
+    }
+  },
+  "Stove": {
+    "Stove": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "StoveSoup": {
+      "parent": "Stove",
+      "pivot": [
+        0.0,
+        0.0,
+        0.921
+      ]
+    }
+  },
+  "Angler": {
+    "Angler": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Nest": {
+    "Nest": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "FordStone": {
+    "FordStone": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "MusicStand": {
+    "MusicStand": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

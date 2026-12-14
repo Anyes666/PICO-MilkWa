@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "processor_revision": "il2cpp-prebuild-v6",
+  "il2cpp_so_sha256": "aae4c400dcf346f3016040599abba6e7204d529709bf127c506cc743523c1685",
+  "global_metadata_sha256": "829c73bf7db350a94964276880ddce78c87090d13ae0af26765fa88b11f70f11",
+  "unity_version": "6000.3.30f1",
+  "unity_template_version": "23",
+  "ndk_version": "27.2.12479018",
+  "abi": [
+    "arm64-v8a"
+  ],
+  "target_sdk": 36,
+  "native_inventory": [
+    {
+      "name": "libPicoAmbisonicDecoder.so",
+      "sha256": "a90306834e8200e419b8786944b112129e2193b302544bc8b2ea6df340dcb8d4"
+    },
+    {
+      "name": "libPicoAudioRouter.so",
+      "sha256": "8815989163d1b09f78c575eea7b8e0646d13ec4a81fa36ba6d565907b5153869"
+    },
+    {
+      "name": "libPicoAudioSDKUnityNativePlugin.so",
+      "sha256": "347d5f94c94774e181ab1649257c36e2169c6e786342da6a3041bd3e16172449"
+    },
+    {
+      "name": "libUnityOpenXR.so",
+      "sha256": "bb911274d88a81bcd3b49328c16a0570130f68fd5a19fec78ace4a0d01e0fca1"
+    },
+    {
+      "name": "libUnityOpenXRHands.so",
+      "sha256": "7436a2d6369ee0efa7a56b490c9d90510a5824768a2cc7c185c0ed15ff74b87d"
+    },
+    {
+      "name": "lib_burst_generated.so",
+      "sha256": "91e3b03b8154237fbb9914762fa3042f269a08d2ff474731113aad40c71734a6"
+    },
+    {
+      "name": "libil2cpp.so",
+      "sha256": "aae4c400dcf346f3016040599abba6e7204d529709bf127c506cc743523c1685"
+    },
+    {
+      "name": "libmain.so",
+      "sha256": "6290bdb70e31ad2c56c075bc82bab675dd85dcbed60f4f0db4374e634cdcb1af"
+    },
+    {
+      "name": "libunity.so",
+      "sha256": "04462e32993d473ffd156a8451413ed12c23756826afbbaa9cdae1fd6d1f3e74"
+    }
+  ],
+  "generated_at": "2026-12-14T19:20:58+00:00"
+}

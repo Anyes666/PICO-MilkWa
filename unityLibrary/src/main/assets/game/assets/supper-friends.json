@@ -1,0 +1,176 @@
+{
+  "Moomoo": {
+    "Moomoo": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "MoomooFootR": {
+      "parent": "Moomoo",
+      "pivot": [
+        -0.143,
+        0.0,
+        0.242
+      ]
+    },
+    "MoomooFootL": {
+      "parent": "Moomoo",
+      "pivot": [
+        0.143,
+        0.0,
+        0.242
+      ]
+    },
+    "MoomooHead": {
+      "parent": "Moomoo",
+      "pivot": [
+        0.0,
+        0.0,
+        0.744
+      ]
+    },
+    "MoomooEyes": {
+      "parent": "MoomooHead",
+      "pivot": [
+        0.0,
+        -0.368394,
+        0.322
+      ]
+    },
+    "MoomooArmR": {
+      "parent": "Moomoo",
+      "pivot": [
+        -0.274,
+        0.0,
+        0.595
+      ]
+    },
+    "MoomooArmL": {
+      "parent": "Moomoo",
+      "pivot": [
+        0.274,
+        0.0,
+        0.595
+      ]
+    }
+  },
+  "Huhu": {
+    "Huhu": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "HuhuFootR": {
+      "parent": "Huhu",
+      "pivot": [
+        -0.143,
+        0.0,
+        0.242
+      ]
+    },
+    "HuhuFootL": {
+      "parent": "Huhu",
+      "pivot": [
+        0.143,
+        0.0,
+        0.242
+      ]
+    },
+    "HuhuHead": {
+      "parent": "Huhu",
+      "pivot": [
+        0.0,
+        0.0,
+        0.748
+      ]
+    },
+    "HuhuEyes": {
+      "parent": "HuhuHead",
+      "pivot": [
+        0.0,
+        -0.382623,
+        0.345
+      ]
+    },
+    "HuhuArmR": {
+      "parent": "Huhu",
+      "pivot": [
+        -0.29,
+        0.015,
+        0.594
+      ]
+    },
+    "HuhuArmL": {
+      "parent": "Huhu",
+      "pivot": [
+        0.29,
+        0.015,
+        0.594
+      ]
+    }
+  },
+  "Guoguo": {
+    "Guoguo": {
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "GuoguoFootR": {
+      "parent": "Guoguo",
+      "pivot": [
+        -0.143,
+        0.0,
+        0.242
+      ]
+    },
+    "GuoguoFootL": {
+      "parent": "Guoguo",
+      "pivot": [
+        0.143,
+        0.0,
+        0.242
+      ]
+    },
+    "GuoguoHead": {
+      "parent": "Guoguo",
+      "pivot": [
+        0.0,
+        0.0,
+        0.738
+      ]
+    },
+    "GuoguoEyes": {
+      "parent": "GuoguoHead",
+      "pivot": [
+        0.0,
+        -0.37229,
+        0.328
+      ]
+    },
+    "GuoguoArmR": {
+      "parent": "Guoguo",
+      "pivot": [
+        -0.27,
+        0.0,
+        0.573
+      ]
+    },
+    "GuoguoArmL": {
+      "parent": "Guoguo",
+      "pivot": [
+        0.27,
+        0.0,
+        0.573
+      ]
+    }
+  }
+}
