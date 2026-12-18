@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=1024, user-scalable=no, viewport-fit=cover"><meta name="theme-color" content="#233e37"><link rel="icon" type="image/png" href="app-icon.png"><title>奶家物语：回响谷</title><link rel="stylesheet" href="valley.css?v=2774d0c0abdf"></head>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=1024, user-scalable=no, viewport-fit=cover"><meta name="theme-color" content="#233e37"><link rel="icon" type="image/png" href="app-icon.png"><title>奶家物语：回响谷</title><link rel="stylesheet" href="valley.css?v=d81cb9572a3d"></head>
 <body>
 <div id="stage">
 <canvas width="1024" height="576" id="world" tabindex="0" aria-label="奶家物语：回响谷，左摇杆移动，右摇杆转向"></canvas>
@@ -7,6 +7,14 @@
 <header class="location"><span class="sigil" data-icon="valley"></span><div><small>奶家物语：回响谷</small><h1 id="area">溪边营地</h1></div></header>
 <button id="quest" class="quest hudbtn"><span class="quest-gem" data-icon="gem"></span><span><strong id="goalTitle">唤醒山顶石钟</strong><small id="goalHint"></small><small id="taskAction"></small></span><i id="gems"></i></button>
 <div class="nav"><button id="mapBtn" class="minimap" aria-label="打开山谷地图"><canvas id="mini" width="214" height="214"></canvas><b>N</b></button><div class="nav-buttons"><button id="callCart" hidden data-act="cart" title="栗壳车（左握把＋X）" aria-label="召唤栗壳车"><i data-icon="cart"></i><kbd>握＋X</kbd></button><button id="audioBtn" aria-label="开启环境声" title="环境声"></button><button id="settingsBtn" data-icon="settings" aria-label="设置与操作" title="设置与操作"></button></div></div>
+<aside id="coach" hidden aria-label="新手练习">
+  <header><img src="assets/portrait-frog.webp" alt="奶蛙"><b id="coachCount"></b><button id="coachSkip">跳过</button></header>
+  <div id="coachTrack" aria-hidden="true"></div>
+  <div aria-live="polite"><strong id="coachTitle"></strong><p id="coachText"></p></div>
+  <button id="coachGo">开始练习</button>
+</aside>
+<div id="gripCue" hidden></div>
+<div id="commandHint" aria-live="polite" hidden></div>
 <div id="boss" hidden><strong>石鼓守卫</strong><small id="bossHint"></small><i><b></b></i></div>
 <aside id="speech" aria-live="polite" hidden><b></b><span></span></aside><div id="impact" aria-hidden="true"></div>
 <div id="toast" aria-live="polite"></div><div id="caption"></div>
@@ -52,11 +60,11 @@
 <section id="panel" hidden aria-label="游戏面板"><div class="sheet"><header><div><small>奶家物语：回响谷</small><h2 id="panelTitle"></h2></div><button id="closePanel" aria-label="关闭面板" data-icon="close"></button></header><div id="panelBody"></div></div>
   <section id="touchEditor" role="dialog" aria-modal="true" aria-labelledby="layoutHeading" hidden>
     <header class="layout-toolbar">
-      <div><h2 id="layoutHeading">调整屏幕按钮</h2><p id="layoutHint" role="status">按住扳机拖动屏幕按钮</p></div>
+      <div><h2 id="layoutHeading">按键与提示位置</h2><p id="layoutHint" role="status">按住扳机拖动，松开定位</p></div>
       <div class="layout-tools"><button type="button" id="layoutDefault">恢复默认</button><button type="button" id="layoutCancel">取消</button><button type="button" id="layoutSave">保存</button></div>
     </header>
-    <div id="layoutField" class="touch-area" role="group" aria-label="可拖动的屏幕按钮"></div>
+    <div id="layoutField" role="group" aria-label="可拖动的按键和提示"></div>
   </section>
 </section>
 <div id="rotate"><span data-icon="rotate"></span><b>请横屏探索回响谷</b><small>将手机转至横向以使用摇杆和技能。</small></div>
-</div><script type="module" src="runtime/valley.js?v=645fc0a6487b"></script></body></html>
+</div><script type="module" src="runtime/valley.js?v=7499a6fe6b1a"></script></body></html>

@@ -26,18 +26,18 @@
 @media(max-height:600px){body.touch #partyStatus{top:145px;left:15px}}
 
 #touchDeck { display:contents; }
-body.touch #touchDeck, #layoutField {
+body.touch #touchDeck {
   position:absolute; display:block; inset:max(55px,calc(env(safe-area-inset-top) + 50px))
     max(10px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));
   pointer-events:none; --stick-size:96px;
 }
-@media(max-height:600px) { body.touch #touchDeck, #layoutField { --stick-size:77px; } }
+@media(max-height:600px) { body.touch #touchDeck { --stick-size:77px; } }
 body.touch #touchDeck #actions { display:contents; position:static; }
 .touch-area [data-control-id] { --key-size:44px; }
 .touch-area [data-control-id="move"] { --key-size:var(--stick-size); }
 .touch-area [data-control-id="attack"] { --key-size:64px; }
 .touch-area [data-control-id="wave"] { --key-size:52px; }
-body.touch #touchDeck [data-control-id], #layoutField .edit-handle {
+body.touch #touchDeck [data-control-id] {
   position:absolute; left:var(--key-x); top:var(--key-y); right:auto; bottom:auto; margin:0;
   width:var(--key-size); height:var(--key-size);
   transform:translate(calc(0% - var(--key-x)),calc(0% - var(--key-y)));
@@ -46,38 +46,9 @@ body.touch #touchDeck [data-control-id], #layoutField .edit-handle {
 body.touch #touchDeck button[data-control-id]:active {
   transform:translate(calc(0% - var(--key-x)),calc(0% - var(--key-y))) scale(.95);
 }
-body.touch #touchDeck #context, #layoutField [data-control-id="use"] { width:max-content; min-width:76px; }
+body.touch #touchDeck #context { width:max-content; min-width:76px; }
 body.touch #touchDeck #context { height:auto; }
 body.touch #context button { min-height:44px; }
-.edit-keys-entry { cursor:pointer; margin-top:2px; }
-#touchEditor { position:absolute; inset:0; color:#fff1cc; }
-.editing-keys #panel { padding:0; background:#102c2a66; backdrop-filter:none; }
-.editing-keys #panel > .sheet { display:none; }
-.editing-keys #hud { opacity:.35; }
-.editing-keys #touchDeck { visibility:hidden; }
-.layout-toolbar {
-  position:absolute; z-index:2; top:max(4px,env(safe-area-inset-top)); left:50%; transform:translateX(-50%);
-  display:flex; align-items:center; justify-content:space-between; gap:18px; width:max-content;
-  max-width:calc(100% - 18px); min-height:45px; padding:2px 6px 2px 14px;
-  color:#fff4d8; background:#253f38f0; border:1px solid #d5bc86; border-radius:11px;
-}
-.layout-toolbar h2 { font-size:16px; line-height:1.25; }
-.layout-toolbar p { color:#e6dec5; font-size:11px; line-height:1.4; }
-.layout-tools { display:flex; align-items:center; gap:4px; }
-.layout-tools button { min-width:45px; min-height:40px; padding:6px 9px; border-radius:7px; font-size:13px; }
-.layout-tools button:focus-visible, .edit-handle:focus-visible { outline:2px solid #ffe6a2; outline-offset:2px; }
-#layoutSave { color:#334335; background:#f4d68b; font-weight:700; }
-#layoutField .edit-handle {
-  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; padding:2px;
-  color:#fff4d1; background:#354f46e8; border:1.5px dashed #f6dda6; border-radius:50%;
-  box-shadow:0 2px 7px #172d2a75; font:600 11px/1.12 "Microsoft YaHei",system-ui,sans-serif;
-  white-space:nowrap; user-select:none; cursor:grab;
-}
-#layoutField .edit-handle svg { width:46%; height:46%; }
-#layoutField [data-control-id="use"] { height:40px; border-radius:25px; font-size:13px; }
-#layoutField .edit-stick { width:35%; height:35%; margin-bottom:3px; border:1px solid #f9e7b8; border-radius:50%; background:#b3bd98; }
-#layoutField .dragging { z-index:1; background:#526f50; border-style:solid; cursor:grabbing; }
-#layoutField .clash { border-color:#ff9f8c; }
 #quickParty { position:absolute;right:max(19px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);display:grid;gap:6px;pointer-events:auto; }
 .quick-member { position:relative;width:51px;height:54px;padding:2px 3px 9px;color:#fff5ce;border:1px solid #d3cca288;border-radius:13px;background:#243f38dc; }
 .quick-member img { display:block;height:100%;width:100%;object-fit:cover;border-radius:9px; }
@@ -121,7 +92,7 @@ body.wind-landing [data-act="jump"]{color:#393019;border-color:#fffcdf;backgroun
 body.touch .companion,body.touch .party-controls button {min-height:44px;}
 body.touch #quickParty {right:max(6px,env(safe-area-inset-right));gap:3px;top:53%;}
 body.touch .quick-member {width:46px;height:46px;}
-body.touch #touchDeck,#layoutField {right:max(65px,calc(env(safe-area-inset-right) + 58px));}
+body.touch #touchDeck {right:max(65px,calc(env(safe-area-inset-right) + 58px));}
 @media(max-height:430px) {
   body.touch .sheet:has(.party-layout) header {padding:4px 15px;}
   body.touch .sheet:has(.party-layout) header small {display:none;}
@@ -1107,7 +1078,7 @@ html,body,#stage { background:transparent !important }
 .location h1 { font-size:25px }
 .location small,.sheet header small { font-size:13px; letter-spacing:.1em }
 .location { top:8px }
-.quest { top:61px; max-width:32vw; padding:6px 10px; line-height:1.3 }
+#hud .quest { top:33%; left:8%; max-width:32vw; padding:6px 10px; line-height:1.3 }
 .quest strong { font-size:19px }
 .quest small,#taskAction { font-size:15px; margin-top:3px }
 body.touch #vitals { top:174px; transform:scale(.9); transform-origin:top left }
@@ -1155,7 +1126,7 @@ body.combat-hud #boss { background:#233e37dc; border-radius:9px }
 @media (min-height:900px) and (max-aspect-ratio:5/4) {
   #hud { --side:38px; --upper:29px; --lower:35px }
   #hud .location { top:var(--upper); left:var(--side) }
-  #hud .quest { top:calc(var(--upper) + 60px); left:var(--side); max-width:306px }
+  #hud .quest { max-width:306px }
   #hud .nav { top:var(--upper); right:var(--side); gap:12px }
   #hud .nav .minimap { width:95px; height:95px }
   #hud .nav-buttons button { width:41px; height:41px; padding:8px }
@@ -1195,3 +1166,105 @@ body.combat-hud #boss { background:#233e37dc; border-radius:9px }
     width:46px; height:46px; padding:10px;
 }
 .xr-notices .primary { position:sticky; top:79px; z-index:2 }
+/* XR layout preview. Measure the original HUD, including transient prompts,
+   while the handles above it take all input. */
+#touchEditor { position:absolute; inset:0; color:#fff1cc; }
+.editing-keys #panel { padding:0; background:#102c2a70; backdrop-filter:none; }
+.editing-keys #panel > .sheet { display:none; }
+.editing-keys #hud { visibility:hidden; }
+.editing-keys #hud #toast { width:min(400px,40vw); height:46px; }
+.editing-keys #hud #speech { display:flex!important; width:min(460px,45vw); height:60px; }
+.editing-keys #hud #touchDeck #context { display:block!important; width:154px; height:44px; }
+.layout-toolbar {
+  position:absolute; z-index:2; top:2.5%; left:50%; transform:translateX(-50%);
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  padding:9px 12px 9px 18px; color:#fff4d8; background:#183b33f5;
+  border:1px solid #d5bc86; border-radius:16px; box-shadow:0 4px 14px #12352e66;
+}
+.layout-toolbar h2 { font-size:18px; line-height:1.3; }
+.layout-toolbar p { color:#e6dec5; font-size:15px; line-height:1.6; }
+.layout-tools { display:flex; gap:6px; }
+.layout-tools button,#coach button { min-height:44px; padding:6px 14px; border-radius:10px; font-size:16px; background:#426156; }
+#layoutSave,#coach #coachGo { color:#203b34; background:#f4d68b; font-weight:700; }
+#layoutSave:disabled { opacity:.45; }
+#layoutField { position:absolute; inset:0; background:radial-gradient(circle,#ffe7ae38 1px,transparent 1.5px) center/32px 32px; }
+#layoutField .edit-handle {
+  position:absolute; display:flex; align-items:center; justify-content:center; padding:0; touch-action:none;
+  color:#fff5d8; background:#1b423bed; border:1.5px dashed #f6dda6; border-radius:11px;
+  box-shadow:0 2px 7px #172d2a75; font:600 17px/1.2 system-ui,sans-serif;
+  white-space:nowrap; user-select:none; cursor:grab;
+}
+#layoutField .edit-handle:not(.round)::before { content:"⠿"; color:#edcc8a; margin-right:6px; }
+#layoutField .edit-handle[data-control-id=party] { writing-mode:vertical-rl; }
+#layoutField .round { border-radius:50%; }
+#layoutField .round svg { width:55%; height:55%; }
+#layoutField .round span { position:absolute; bottom:-12px; padding:2px 4px; border-radius:6px; background:#27483e; font-size:14px; }
+#layoutField .dragging { z-index:3; background:#436e51; border-style:solid; cursor:grabbing; transform:none; }
+#layoutField .clash { background:#852f26; border:2px solid #ffad91; }
+#panel[data-which=settings] #editTouchLayout { background:#31594b; color:#fff6d9; }
+#panel[data-which=settings] :is(#editTouchLayout,#startPractice) { min-height:48px; font-weight:650; }
+#hud.practicing #quest { visibility:hidden; }
+#coach {
+  position:absolute; top:33%; left:8%; width:min(304px,31vw); padding:12px 16px 16px;
+  pointer-events:auto; color:#fffae6; background:linear-gradient(120deg,#153f37f7,#203e34f2);
+  border:1px solid #ffda948c; border-radius:15px; box-shadow:0 5px 18px #102d2866;
+}
+#coach header { display:flex; align-items:center; gap:8px; font-size:16px; color:#ffdf99; min-height:34px; }
+#coach header span { width:22px; height:22px; }
+#coach #coachSkip { margin:-6px -7px -6px auto; color:#fff5d5; background:none; }
+#coachTrack { display:flex; gap:5px; margin:8px 0 12px; }
+#coachTrack i { flex:1; height:4px; background:#ffffff38; border-radius:3px; }
+#coachTrack i.passed { background:#9bd2a7; }
+#coachTrack i.current { background:#ffd988; }
+#coach strong { font-size:21px; }
+#coach p { margin-top:5px; font-size:17px; line-height:1.5; }
+#coachGo { margin-top:12px; width:100%; }
+#hud .lesson-target { outline:3px solid #ffe199; outline-offset:3px; box-shadow:0 0 14px 3px #ffda83aa; }
+.quick-member.down { border:2px solid #f4cd8e; }
+.quick-member.down img { filter:grayscale(1); opacity:.58; }
+.quick-member.down .slot-state { font-size:14px; color:#fff8dc; background:#7c402d; }
+.cake-stock { grid-column:1/-1; display:flex; justify-content:space-between; align-items:center; gap:12px; padding:12px 16px; border-radius:12px; background:#e4e7d6; }
+.cake-stock p { margin-top:4px; }
+#makeCake,.revive-card button { border-radius:10px; padding:10px 18px; min-height:46px; background:#345749; color:#fff6da; font-weight:650; }
+.cake-stock button:disabled,.revive-card button:disabled { background:#d7d8c6; color:#606555; }
+#panel[data-which=revive] .sheet { width:min(585px,88vw); border-radius:18px; }
+.revive-card { display:grid; grid-template-columns:100px 1fr; gap:20px; align-items:center; }
+.revive-card img { border-radius:50%; width:100px; border:3px solid #d6bd85; }
+.revive-card h3 { font-size:21px; margin:0; }
+.revive-card p { margin:8px 0; }
+.revive-card small { font-size:16px; color:#75522e; }
+.revive-card footer { display:flex; gap:12px; justify-content:flex-end; grid-column:1/-1; }
+#reviveCancel { background:#dfe3d3; color:#294637; min-width:110px; }
+#coach header img,.frog-note img { border-radius:50%; border:2px solid #edc882; object-fit:cover; }
+#coach header img { width:39px; height:39px; }
+#gripCue,#commandHint { position:absolute; pointer-events:none; left:50%; transform:translateX(-50%); padding:9px 16px; font-size:17px; font-weight:650; border-radius:16px; color:#ffe8a6; background:#163d34f5; width:max-content; max-width:56%; text-align:center; line-height:1.45; white-space:pre-line; z-index:2 }
+#gripCue { top:69% }
+#commandHint { top:60%; font-size:19px; color:#fff9de; border:1px solid #f2cf84ad }
+#hud .nav-buttons #callCart[data-locked=true] { border-style:dashed; color:#e6e2c8 }
+#hud .nav-buttons #callCart { grid-column:2; grid-row:2 }
+#panel[data-which=lesson] .sheet,#panel[data-which=drills] .sheet { width:min(850px,94vw); border-radius:20px; }
+#panel[data-which=lesson] .sheet>header,#panel[data-which=drills] .sheet>header { padding:10px 24px; }
+#panel:is([data-which=lesson],[data-which=drills]) #closePanel { width:44px; height:44px; padding:10px; }
+.frog-class { display:grid; gap:14px; }
+.frog-note { display:flex; gap:16px; align-items:center; background:#275246; color:#fff7dc; padding:12px 18px; border-radius:14px; }
+.frog-note img { width:74px; height:74px; }
+.frog-note h3 { color:#ffe09c; margin:0 0 4px; font-size:21px; }
+.lesson-keys { display:grid; grid-template-columns:1fr 1fr; column-gap:20px; font-size:16px; line-height:1.4; }
+.lesson-keys span { display:flex; gap:8px; align-items:center; border-bottom:1px solid #415a4920; padding:7px 0; }
+.lesson-keys b { flex-shrink:0; color:#305b49; }
+.frog-class footer { display:flex; justify-content:flex-end; gap:12px; position:sticky; bottom:0; background:#f3efdf; padding:5px 0; }
+.frog-class button { min-height:46px; padding:9px 19px; border-radius:10px; font-weight:650; font-size:17px; background:#e0e2d1; }
+.frog-class button.primary { background:#31594b; color:#fff6d9; }
+.frog-class .lesson-tip { color:#6f5028; }
+#fruitTrail,#drillBox { position:relative; padding:24px; border-radius:16px; background:#e0e6d7; text-align:center; }
+#fruitTrail { display:flex; justify-content:center; align-items:center; height:118px; font-size:18px; }
+#lessonFruit { touch-action:none; position:absolute; left:24px; z-index:1; background:#edbb66; width:74px; height:74px; padding:15px; border-radius:50%; }
+#lessonBowl { position:absolute; right:16px; background:#365e51; color:#fff5ce; width:132px; padding:18px 0; border-radius:8px 8px 50px 50px; }
+#drillBox b { font-size:25px; }
+#drillBox p { font-size:18px; margin:12px 0; }
+#drillBox small { font-size:16px; color:#73532e; }
+#lockBasics[aria-pressed=true] { background:#31594b; color:#fff6d9; }
+#perspective { margin-bottom:8px; }
+#perspective button { min-height:44px; }
+#viewHint { display:block; margin-top:6px; font-size:15px; line-height:1.5; }
+@media(max-height:700px){ .frog-class { gap:7px; } .lesson-keys span { padding:3px 0; } .frog-note img { width:54px; height:54px; } }
